@@ -1,0 +1,30 @@
+## Organisasjoner
+
+* [HL7 International](http://www.hl7.org/)
+* [HL7 Norge](https://www.hl7.no/)
+* [Direktoratet for e-helse](https://www.ehelse.no)
+
+## Dokumentasjon
+
+* [HL7 FHIR](https://www.hl7.org/fhir/) - [Downloads](http://hl7.org/fhir/downloads.html)
+
+## Verktøy
+
+* [Forge](https://fhir.furore.com/forge/)
+* [Simplifier.net](https://simplifier.net/)
+* [clinFHIR](http://clinfhir.com/)
+
+## Community
+
+* [HL7 FHIR Wiki](http://wiki.hl7.org/index.php?title=FHIR) - et godt sted å starte
+* [FHIR The Next big Thing (Internt i Direktoratet for e-helse)](https://sh.ehelse.no/Styring/Standardisering/FHIR/Delte%20dokumenter/FHIR-TNT)
+* [FHIR Community Forum](http://community.fhir.org/)
+* [FHIR Chat på Zulip](https://chat.fhir.org/login/)
+
+## Blogger
+
+* [Health Intersections](http://www.healthintersections.com.au/) (Grahame Grieve)
+* [The Fhirplace](https://thefhirplace.com/) (Ewout Kramer)
+* [Hay on FHIR](https://fhirblog.com/)
+
+Flere: [FHIR Blogs](http://wiki.hl7.org/index.php?title=FHIR_Blogs)
