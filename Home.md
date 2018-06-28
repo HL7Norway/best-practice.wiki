@@ -2,6 +2,11 @@ Disse sidene er for å **utvikle** og dokumentere "best practice" for bruk av HL
 
 Det er ønskelig at alle som jobber med FHIR-profilering laster opp sitt arbeide og deler sine erfaringer med andre. Arbeidet er dugnadsdrevet og alle som jobber med HL7 FHIR i Norge oppfordres til å delta. 
 
+Prosjekter:
+
+* [Basisprofiler basert på R3](https://github.com/HL7Norway/basisprofiler-r3)
+* [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4) (starter desember 2018)
+
 Kontaktpersoner: 
 
 * [Espen Stranger Seland](mailto:espen.stranger.seland@ehelse.no) (Direktoratet for e-helse, Teknisk styringskommité HL7 Norge) - [rockphotog](https://github.com/rockphotog)
