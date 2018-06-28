@@ -5,7 +5,7 @@ Det er ønskelig at alle som jobber med FHIR-profilering laster opp sitt arbeide
 Prosjekter:
 
 * [Basisprofiler basert på R3](https://github.com/HL7Norway/basisprofiler-r3)
-* [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4) (starter desember 2018)
+* [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4) (antatt start desember 2018)
 
 Kontaktpersoner: 
 
