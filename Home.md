@@ -13,6 +13,6 @@ Kontaktpersoner:
 * [Thomas Tveit Rosenlund](mailto:thomas.tveit.rosenlund@ehelse.no) (Direktoratet for e-helse)
 * Øyvind Aassve (Direktoratet for e-helse, Teknisk styringskommité HL7 Norge)
 
-_Innholdet er ikke normativt_ og kan ikke ses på som en helseinformatikk-standard publisert av Direktoratet for e-helse. 
+_Innholdet er ikke normativt_ og kan ikke ses på som en helseinformatikk-standard publisert av Direktoratet for e-helse. Deler av innholdet kan dog på sikt bli gjenstand for normering. 
 
 
