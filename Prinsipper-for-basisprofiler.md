@@ -14,3 +14,5 @@ Prinsipper for utvikling og bruk av norske basisprofiler.
 * Kommunikasjon mellom virksomheter (REST, messaging, documents) _skal_ bruke eller basere seg på basisprofilene (mange til mange, mange til én)
 * Kommunikasjon i én til én-integrasjoner _bør_ basere seg på basisprofilene
 
+# Navngivning
+TODO
