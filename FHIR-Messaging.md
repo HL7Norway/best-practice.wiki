@@ -1,1 +1,13 @@
-_Kommer_
+## Mål
+
+Lage implementasjonsguide for _messaging_, blant annet for å erstatte HIS 80601:2006Hodemelding 1.2.
+
+## Prioritering
+
+Direktoratet for e-helse i sin tiltaksplan i _Veikart og planer for e-helsestandarder 2018-2022_ foreløpig satt tiltaket _Utrede bruk av internasjonale standarder for meldingsutveksling_ i 2021-2022. Prosjekter som melder sin interesse oppfordres til å skrive seg inn under.
+
+## Prosjekter som har meldt sin interesse
+* Digitale innbyggertjenester (DIS), Helsenorge.no
+  * Bruker i dag en hybrid av Hodemelding og FHIR-ressurser.
+* Velferdsteknologisk knutepunkt (VKP), Velferdsteknologiprogrammet
+  * Egen profil av _MessageHeader_ i drift
