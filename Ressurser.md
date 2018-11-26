@@ -20,6 +20,7 @@
 * [FHIR The Next big Thing (Internt i Direktoratet for e-helse)](https://sh.ehelse.no/Styring/Standardisering/FHIR/Delte%20dokumenter/FHIR-TNT)
 * [FHIR Community Forum](http://community.fhir.org/)
 * [FHIR Chat på Zulip](https://chat.fhir.org/login/)
+* [GForge](https://gforge.hl7.org/gf/project/fhir/) - tracker for FHIR-standarden
 
 ## Blogger
 
