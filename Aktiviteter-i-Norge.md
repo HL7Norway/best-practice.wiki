@@ -21,14 +21,19 @@ Et utdrag [ligger i repo som PDF](https://github.com/HL7Norway/best-practice/blo
 
 ### Direktoratet for e-helse
 * Nasjonalt velferdsteknologiprogram
+  * Velferdsteknologisk knutepunkt (VKP)
+  * mHelse POC
 * Skjemaportal DIS (Digitale innbyggertjenester for spesialisthelsetjenesten)
 * Kjernejournal - Kritisk informasjon
 * Elektronisk helsekort for gravide (på vent)
 * IKT-støtte for terminologi og kodeverk
-* mHelse POC
+  * FHIR-API i HealthTerm
 * Avstandsoppfølgings-applikasjon, til bruk i Trondheims-pilot
 * Nasjonalt løft timer og henvisninger
 * Grunndata
+  * Modernisering av folkeregisteret - helse (MF Helse)
+  * Adresseregisteret
+  * m.fl.
 * eResept - Sentral forskrivningsmodul (SFM)
 * Førerrett - Statens vegvesen (SMART on FHIR)
 
