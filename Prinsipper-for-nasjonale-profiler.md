@@ -12,14 +12,14 @@ Eksempler på anvendelser knyttet til informasjon om en pasient:
 * Vaksiner
 * Labresultater/tester
 
-Se for eksempel [Argonaut Data Query Implementation Guide](http://www.fhir.org/guides/argonaut/r2/) og [andre under Argonaut](http://argonautwiki.hl7.org/index.php?title=Main_Page). (TODO InterOpehn/NHS)
+Se for eksempel [Argonaut Data Query Implementation Guide](http://www.fhir.org/guides/argonaut/r2/) og [andre under Argonaut](http://argonautwiki.hl7.org/index.php?title=Main_Page) og [InterOpen CareConnect / NHS UK](https://nhsconnect.github.io/CareConnectAPI/).
 
 # Design
 
 * Baserer seg på basisprofiler der dette finnes
 * Delvis åpen, for å dekke generelle eller helt spesifikke behov avhengig av anvendelsen
 * Bottom up
-  * Obligatoriske attributter ([must support](https://www.hl7.org/fhir/conformance-rules.html#mustSupport)
+  * Obligatoriske attributter ([must support](https://www.hl7.org/fhir/conformance-rules.html#mustSupport))
   * Obligatoriske identifikatorer
   * Obligatoriske kodeverk
   * Obligatoriske extensions
