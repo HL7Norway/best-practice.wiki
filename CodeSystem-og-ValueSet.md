@@ -12,7 +12,7 @@ CodeSystem ressursen benyttes til å definere kodene som hører sammen i ett kod
 
 Eksempler på CodeSystem definert opp i forbindelse med velferdsteknologisk knutepunkt:
 * [vkp-emergency-level](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/CodeSystem/vkp-emergency-level-v05.codesystem.xml)
-* [vkp-medicationdispense-events](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/CodeSystem/vkp-medicationdispense-events-v05.codesystem.xml)
+* [vkp-medicationdispense-events](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/CodeSystem/vkp-medicationdispense-events-v06.codesystem.xml)
 
 # ValueSet
 
@@ -24,4 +24,4 @@ ValueSets ressursen benyttes til å definere opp subsett eller samensetning av k
 
 Eksempler på ValueSets definert opp i forbindelse med velferdsteknologisk knutepunkt:
 * [vkp-emergency-level](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/ValueSet/vkp-emergency-level-v05.valueset.xml)
-* [vkp-medicationdispense-events](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/ValueSet/vkp-medicationdispense-events-v05.valueset.xml)
+* [vkp-medicationdispense-events](https://git.sarepta.ehelse.no/utvikling/FHIR/blob/master/vkp/ValueSet/vkp-medicationdispense-events-v06.valueset.xml)
