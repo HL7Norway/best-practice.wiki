@@ -37,6 +37,9 @@ Et utdrag [ligger i repo som PDF](https://github.com/HL7Norway/best-practice/blo
 * eResept - Sentral forskrivningsmodul (SFM)
 * Førerrett - Statens vegvesen (SMART on FHIR)
 
+### Statens legemiddelverk
+* SAFEST
+
 
 
 
