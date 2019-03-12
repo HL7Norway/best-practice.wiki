@@ -14,6 +14,10 @@
 * [Simplifier.net](https://simplifier.net/)
 * [clinFHIR](http://clinfhir.com/)
 
+## Hvordan profilere
+
+* [Profiling Academy](https://simplifier.net/guide/profilingacademy/modules)
+
 ## Community
 
 * [HL7 FHIR Wiki](http://wiki.hl7.org/index.php?title=FHIR) - et godt sted å starte
