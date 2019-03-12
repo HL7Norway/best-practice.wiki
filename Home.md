@@ -6,6 +6,7 @@ Prosjekter:
 
 * [Basisprofiler basert på R3](https://github.com/HL7Norway/basisprofiler-r3)
 * [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4) (2019)
+* [HelseAPI](https://github.com/HL7Norway/HelseAPI) - konsept/idé-fase
 
 Kontaktpersoner: 
 
