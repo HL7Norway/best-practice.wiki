@@ -4,4 +4,8 @@ Det er antydet et behov om en norsk arkitektur for SMART on FHIR. Hvilke ressurs
 
 ## Aktiviteter
 
-SMART on FHIR for fastlege-EPJ skal prøves ut i prosjektet Digital førerrett i samarbeid mellom Direktoratet for e-helse og Statens vegvesen. Det vil bli utarbeidet en liste over forskjellige nivåer på ressurser/profiler og funksjonalitet som må være på plass med en implementasjonsguide.  
+SMART on FHIR for fastlege-EPJ skal prøves ut i prosjektet Digital førerrett i samarbeid mellom Direktoratet for e-helse og Statens vegvesen. Det vil bli utarbeidet en liste over forskjellige nivåer på ressurser/profiler og funksjonalitet som må være på plass med en implementasjonsguide. 
+
+## Anbefaling om bruk av SMART on FHIR
+
+Direktoratet for e-helse har publisert en [anbefaling om bruk av SMART on FHIR](https://ehelse.no/standarder-kodeverk-og-referansekatalog/standarder-og-referansekatalog/anbefaling-om-bruk-av-smart-on-fhir).
