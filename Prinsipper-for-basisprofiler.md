@@ -15,4 +15,5 @@ Prinsipper for utvikling og bruk av norske basisprofiler. Disse er ikke vedtatte
 * Kommunikasjon i én til én-integrasjoner _bør_ basere seg på basisprofilene
 
 # Navngivning
-TODO
+
+`no-basis-[ressursnavn]`
