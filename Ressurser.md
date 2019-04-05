@@ -22,7 +22,7 @@
 
 * [HL7 FHIR Wiki](http://wiki.hl7.org/index.php?title=FHIR) - et godt sted å starte
 * [FHIR Community Forum](http://community.fhir.org/)
-* [FHIR Chat på Zulip](https://chat.fhir.org/login/)
+* [FHIR Chat på Zulip](https://chat.fhir.org/login/) - norsk stream: [#norway](https://chat.fhir.org/#narrow/stream/179226-norway)
 * [GForge](https://gforge.hl7.org/gf/project/fhir/) - tracker for FHIR-standarden
 
 ## Blogger
