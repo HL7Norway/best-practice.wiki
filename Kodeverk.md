@@ -1,8 +1,6 @@
-# Bruk av kodeverk i FHIR
-
 Kodeverk kan brukes i flere elementer i FHIR. Typisk eksempel er i Idenfifier, CodeableConcept og alle ressurser som benytter disse element-typene. Kodeverk benyttes i utgangspunktet likt i disse elementene, men angivelsen av kodeverk kan benytte flere forskjellige metoder som vi skal gå igjennom her.
 
-## Bruk av kodeverk fra [Volven.no](https://www.volven.no)
+# Bruk av kodeverk fra [Volven.no](https://www.volven.no)
 
 Alle kodeverk på Volven.no er identifisert ved en [OID](https://en.wikipedia.org/wiki/Object_identifier). 
 
@@ -92,4 +90,14 @@ Ulempe med bruk av OID er at FHIR servere ikke kan finne kodeverkene og benytte 
  ]
 }
 ```
+# Internasjonale terminologier og kodeverk
+
+Flere kodeverk har gitte namespace, se et [utvalg på HL7 sine sider](https://www.hl7.org/fhir/terminologies-systems.html).
+
+## Eksempler
+```
+SNOMED CT = http://snomed.info/sct
+ISO Country & Regional Codes = urn:iso:std:iso:3166	
+```
+
 
