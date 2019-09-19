@@ -14,7 +14,9 @@
 * [Simplifier.net](https://simplifier.net/)
 * [clinFHIR](http://clinfhir.com/)
 
-## Hvordan profilere
+## Opplæring og kurs
+
+### Hvordan profilere
 
 * [Profiling Academy](https://simplifier.net/guide/profilingacademy/modules)
 
