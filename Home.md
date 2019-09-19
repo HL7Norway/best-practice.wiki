@@ -4,7 +4,7 @@ Det er ønskelig at alle som jobber med FHIR-profilering laster opp sitt arbeide
 
 ## Introduksjon til HL7 FHIR
 
-[![Video of FHIR Executive Summary presentation](http://img.youtube.com/vi/YKr-MpptnYU/0.jpg)](http://www.youtube.com/watch?v=YKr-MpptnYU?start=464 "FHIR Executive Summary")
+[FHIR Executive Summary](https://youtu.be/YKr-MpptnYU?t=464) - YouTube (ca 70 minutter) - Video med René Spronk
 
 For mer informasjon, se på siden for [ressurser](https://github.com/HL7Norway/best-practice/wiki/Ressurser).
 
