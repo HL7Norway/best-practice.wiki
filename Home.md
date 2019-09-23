@@ -10,10 +10,20 @@ For mer informasjon, se på siden for [ressurser](https://github.com/HL7Norway/b
 
 ## Prosjekter
 
-* [Basisprofiler basert på R3](https://github.com/HL7Norway/basisprofiler-r3)
-* [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4) (2019)
+### Under forvaltning/videreutvkling
+
+* [Basisprofiler basert på R4](https://github.com/HL7Norway/basisprofiler-r4)
+
+### Under utvikling
+
+* [Velferdsteknologisk knutepunkt FHIR R4](https://github.com/HL7Norway/VKP-R4)
+* [SAFEST](https://github.com/HL7Norway/SAFEST) - strukturert legemiddelinformasjon
+* [Grunndata](https://github.com/HL7Norway/Grunndata-profiles)
 * [HelseAPI](https://github.com/HL7Norway/HelseAPI) - konsept/idé-fase
 
+### Ikke lenger forvaltet
+
+* [Basisprofiler basert på R3](https://github.com/HL7Norway/basisprofiler-r3)
 ## Kontaktpersoner
 
 * [Espen Stranger Seland](mailto:espen.stranger.seland@ehelse.no) (Direktoratet for e-helse, Teknisk styringskommité HL7 Norge) - [rockphotog](https://github.com/rockphotog)
