@@ -2,6 +2,8 @@
 
 Det er antydet et behov om en norsk arkitektur for SMART on FHIR. Hvilke ressurser/profiler som bør være med i et minimumssett, bruk sammen med HelseId etc. og flere spørsmål må avklares der man ikke kan benytte direkte det som er beskrevet i SMART on FHIR/Argonaut. 
 
+Utvikling/testing av implementasjonsguide/profiler [har eget repository](https://github.com/HL7Norway/HelseAPI). 
+
 ## Aktiviteter
 
 SMART on FHIR for fastlege-EPJ skal prøves ut i prosjektet Digital førerrett i samarbeid mellom Direktoratet for e-helse og Statens vegvesen. Det vil bli utarbeidet en liste over forskjellige nivåer på ressurser/profiler og funksjonalitet som må være på plass med en implementasjonsguide. 
