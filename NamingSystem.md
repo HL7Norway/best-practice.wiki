@@ -5,14 +5,21 @@
 
 ### Oppgaver
 
-Opprette et sett felles NamingSystems som en del av basisprofilene.
+Opprette et sett felles NamingSystems som en del av basisprofilene
+
+#### Utført
 
 * Fødselsnummer
 * D-nummer
 * DUF-nummer
 * Felles hjelpenummer
-* Helsepersnoellnummer (HPR)
+* Helsepersonellnummer (HPR)
 * Kommunenummer
+* Bydelsnummer
+
+#### Planlagt
+
+* FEST-id
 
 ### Eksempel
 Eksempel på forslag til NamingSystem for [fødselsnummer](https://git.sarepta.ehelse.no/utvikling/FHIR/raw/master/norway/NamingSystem/no-fodselsnummer.namingsystem.xml)
