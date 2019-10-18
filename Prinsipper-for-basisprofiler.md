@@ -1,4 +1,4 @@
-Prinsipper for utvikling og bruk av norske basisprofiler. Disse er ikke vedtatte og er under utvikling. 
+Prinsipper for utvikling og bruk av norske basisprofiler.  
 
 # Design
 
