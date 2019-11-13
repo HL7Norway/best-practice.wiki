@@ -100,7 +100,7 @@ SNOMED CT = http://snomed.info/sct
 ISO Country & Regional Codes = urn:iso:std:iso:3166	
 ```
 
-# Se også
+## Se også
 
 * [Måleenhet](https://github.com/HL7Norway/best-practice/wiki/M%C3%A5leenhet)
 
