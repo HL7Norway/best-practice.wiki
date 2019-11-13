@@ -4,7 +4,7 @@ UCUM benyttes både av [International Patient Summary v0.2.0](http://hl7.org/fhi
 
 # Ressurser
 
-* [Hvordan bruke UCUM med FHIR](https://www.hl7.org/fhir/ucum.html)
+* [Hvordan bruke UCUM med FHIR](https://www.hl7.org/fhir/ucum.html) <br/> Beskriver blant annet hvordan man konstruerer ValueSet (subsett) av UCUM.
 
 # Eksempel
 
