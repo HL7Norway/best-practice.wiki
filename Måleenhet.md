@@ -1,0 +1,16 @@
+For måleenheter skal det benyttes _[The Unified Code for Units of Measure](https://unitsofmeasure.org)_ (UCUM).
+
+UCUM benyttes både av [International Patient Summary v0.2.0](http://hl7.org/fhir/uv/ips/2018Sep/StructureDefinition-quantity-uv-ips.html) (IPS) og [HL7 FHIR Vital Signs](https://www.hl7.org/fhir/observation-vitalsigns.html)
+
+# Ressurser
+
+* [Hvordan bruke UCUM med FHIR](https://www.hl7.org/fhir/ucum.html)
+
+# Eksempel
+
+``"valueQuantity": {
+        "value": 107,
+        "unit": "mmHg",
+        "system": "http://unitsofmeasure.org",
+        "code": "mm[Hg]"
+      },``
