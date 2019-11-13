@@ -8,9 +8,11 @@ UCUM benyttes både av [International Patient Summary v0.2.0](http://hl7.org/fhi
 
 # Eksempel
 
-``"valueQuantity": {
+```
+"valueQuantity": {
         "value": 107,
         "unit": "mmHg",
         "system": "http://unitsofmeasure.org",
         "code": "mm[Hg]"
-      },``
+      },
+```
