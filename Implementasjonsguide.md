@@ -2,6 +2,10 @@
 
 TODO
 
+### Anvendelse
+
+Implementasjonsguiden må være klar på hvilke anvendelser den er ment å løse. Den må fortelle om den er basis for videre profilering, eller skal brukes som den er. 
+
 ### Publisering
 
 TODO (Verktøy, IG Publisher, Simplifier.net etc.)
