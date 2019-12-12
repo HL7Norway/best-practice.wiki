@@ -12,6 +12,10 @@ Implementasjonsguiden må være klar på hvilke anvendelser den er ment å løse
 
 TODO (Verktøy, IG Publisher, Simplifier.net, prinsipper for åpne API, etc.)
 
+#### Pakketering
+
+* [NPM Package Specification](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification)
+
 ## Versjonering
 
 Versjonsnummerering av implementasjonsguider er STOR.MINDRE.FIKS
