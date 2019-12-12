@@ -1,1 +1,1 @@
-Flyttet til [/docs/implementationguide.md](https://github.com/HL7Norway/best-practice/blob/master/docs/implementationguide.md)
+Flyttet til https://github.com/HL7Norway/best-practice/blob/master/docs/implementationguide.md
