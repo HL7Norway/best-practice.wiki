@@ -1,1 +1,0 @@
-Erstattet av https://github.com/HL7Norway/best-practice/blob/espen-kladd/docs/resources.md
