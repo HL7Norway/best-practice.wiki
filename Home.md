@@ -1,5 +1,3 @@
-Disse sidene er for å **utvikle** og dokumentere "best practice" for bruk av HL7 FHIR, herunder profilering og opprettelse av extensions. 
+Alt innhold er flyttet over til repository: [Startside best practice](https://github.com/HL7Norway/best-practice)
 
-Det er ønskelig at alle som jobber med FHIR-profilering laster opp sitt arbeide og deler sine erfaringer med andre. Arbeidet er dugnadsdrevet og alle som jobber med HL7 FHIR i Norge oppfordres til å delta. 
-
-Innhold fra wiki blir nå flyttet over til repo'et: [Startside best practice](https://github.com/HL7Norway/best-practice)
+Den er også publisert for bedre lesbarhet og deling her: :point_right: [Beste praksis for HL7 FHIR](https://hl7norway.github.io/best-practice/)  :point_left: 
